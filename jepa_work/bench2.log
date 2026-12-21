@@ -1,0 +1,38 @@
+seed 0
+embedding std 1.8208892345428467
+seed 1
+embedding std 2.6098411083221436
+seed 2
+embedding std 2.2743654251098633
+                   RMSE            R2       
+                   mean    std   mean    std
+model      item                             
+GRU64      100ms  0.484  0.016  0.843  0.010
+           200ms  0.649  0.023  0.717  0.020
+           50ms   0.399  0.010  0.894  0.005
+JEPA_probe 100ms  0.832  0.138  0.528  0.159
+           200ms  0.933  0.124  0.410  0.160
+           50ms   0.770  0.177  0.589  0.191
+last_value 100ms  0.951  0.000  0.395  0.000
+           200ms  1.077  0.000  0.223  0.000
+           50ms   0.895  0.000  0.463  0.000
+ridge_AR   100ms  0.387  0.000  0.900  0.000
+           200ms  0.535  0.000  0.808  0.000
+           50ms   0.291  0.000  0.943  0.000
+                            mean    std
+model       item                       
+GRU64       az_stuck       0.497  0.000
+            gyro_bias      0.908  0.005
+            vibration40Hz  0.624  0.003
+JEPA_latent az_stuck       0.711  0.062
+            gyro_bias      0.905  0.019
+            vibration40Hz  0.549  0.021
+JEPA_probe  az_stuck       0.497  0.000
+            gyro_bias      0.854  0.017
+            vibration40Hz  0.610  0.005
+last_value  az_stuck       0.534  0.000
+            gyro_bias      0.775  0.000
+            vibration40Hz  0.565  0.001
+ridge_AR    az_stuck       0.497  0.000
+            gyro_bias      0.930  0.000
+            vibration40Hz  0.635  0.002

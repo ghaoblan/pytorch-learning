@@ -1,0 +1,58 @@
+train windows 115922 {'9b1dd6ad_CODEV': 64701, '3385d325_H7MINI': 21511, 'd8518545_HKUST': 46726, 'e13491e2_X25(102Hz->200)': 16035}
+seed 0
+seed 1
+seed 2
+item                                 100ms  200ms   50ms
+test                     model                          
+3385d325_H7MINI          GRU64       0.326  0.123  0.462
+                         JEPA_probe  0.003 -0.155  0.123
+                         last_value  0.408 -0.272  0.724
+                         ridge_AR    0.428  0.094  0.678
+9b1dd6ad_CODEV           GRU64       0.707  0.458  0.838
+                         JEPA_probe  0.363  0.258  0.451
+                         last_value -0.777 -1.268 -0.675
+                         ridge_AR    0.712  0.460  0.844
+d8518545_HKUST           GRU64      -0.066 -0.224  0.186
+                         JEPA_probe -0.530 -0.534 -0.519
+                         last_value  0.701  0.495  0.857
+                         ridge_AR    0.382  0.278  0.581
+e13491e2_X25(102Hz->200) GRU64       0.224  0.082  0.232
+                         JEPA_probe -0.098 -0.149 -0.087
+                         last_value -5.070 -5.576 -4.711
+                         ridge_AR   -0.167 -0.257 -0.489
+item                                  az_stuck  gyro_bias  vibration40Hz
+test                     model                                          
+3385d325_H7MINI          GRU64           0.494      0.910          0.735
+                         JEPA_latent     0.531      0.947          0.500
+                         JEPA_probe      0.495      0.902          0.662
+                         last_value      0.442      0.934          0.723
+                         ridge_AR        0.493      0.918          0.750
+9b1dd6ad_CODEV           GRU64           0.497      0.858          0.568
+                         JEPA_latent     0.728      0.936          0.532
+                         JEPA_probe      0.498      0.827          0.564
+                         last_value      0.568      0.735          0.531
+                         ridge_AR        0.499      0.857          0.569
+d8518545_HKUST           GRU64           0.499      0.895          0.576
+                         JEPA_latent     0.500      0.888          0.480
+                         JEPA_probe      0.500      0.833          0.552
+                         last_value      0.483      0.956          0.807
+                         ridge_AR        0.498      0.933          0.713
+e13491e2_X25(102Hz->200) GRU64           0.500      0.925          0.653
+                         JEPA_latent     0.586      0.993          0.533
+                         JEPA_probe      0.501      0.918          0.646
+                         last_value      0.493      0.753          0.576
+                         ridge_AR        0.501      0.907          0.650
+                   mean    std
+model      item               
+GRU64      100ms  0.298  0.294
+           200ms  0.110  0.253
+           50ms   0.430  0.283
+JEPA_probe 100ms -0.065  0.340
+           200ms -0.145  0.302
+           50ms  -0.008  0.384
+last_value 100ms -1.184  2.413
+           200ms -1.655  2.453
+           50ms  -0.951  2.352
+ridge_AR   100ms  0.339  0.332
+           200ms  0.144  0.277
+           50ms   0.403  0.547
